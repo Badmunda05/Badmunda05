@@ -1,0 +1,32 @@
+name: Refresh profile overview
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/profile.py'
+      - '.github/workflows/profile.yml'
+permissions:
+  contents: write
+concurrency: profile-overview
+jobs:
+  render:
+    if: github.repository == 'Badmunda05/Badmunda05' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render public stats
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile.py
+      - name: Publish changed card
+        run: |
+          git add assets/overview.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public GitHub stats'
+          git pull --rebase
+          git push
