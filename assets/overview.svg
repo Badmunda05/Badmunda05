@@ -109,37 +109,37 @@
 <text x="51" y="536" fill="#c8a6ff" font-size="15" font-weight="700" text-anchor="start" letter-spacing="2">TOP LANGUAGES</text>
 <rect x="226" y="530" width="578" height="1" rx="0" fill="#393354"/>
 <g clip-path="url(#bar)">
-<rect x="36" y="557" width="422.86590636513307" height="16" rx="0" fill="#ad89ff"/>
+<rect x="36" y="557" width="422.31262903212325" height="16" rx="0" fill="#ad89ff"/>
 </g>
 <rect x="36" y="596" width="12" height="12" rx="6" fill="#ad89ff"/>
 <text x="57" y="608" fill="#faf7ff" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">C++</text>
-<text x="258" y="608" fill="#bcb8d6" font-size="18" font-weight="600" text-anchor="end" letter-spacing="0">55.1%</text>
+<text x="258" y="608" fill="#bcb8d6" font-size="18" font-weight="600" text-anchor="end" letter-spacing="0">55.0%</text>
 <g clip-path="url(#bar)">
-<rect x="458.86590636513307" y="557" width="227.78335604555454" height="16" rx="0" fill="#63ccff"/>
+<rect x="458.31262903212325" y="557" width="228.4901749673821" height="16" rx="0" fill="#63ccff"/>
 </g>
 <rect x="298" y="596" width="12" height="12" rx="6" fill="#63ccff"/>
 <text x="319" y="608" fill="#faf7ff" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">Python</text>
-<text x="520" y="608" fill="#bcb8d6" font-size="18" font-weight="600" text-anchor="end" letter-spacing="0">29.7%</text>
+<text x="520" y="608" fill="#bcb8d6" font-size="18" font-weight="600" text-anchor="end" letter-spacing="0">29.8%</text>
 <g clip-path="url(#bar)">
-<rect x="686.6492624106876" y="557" width="50.38710021479218" height="16" rx="0" fill="#ff98bc"/>
+<rect x="686.8028039995054" y="557" width="50.3211737827831" height="16" rx="0" fill="#ff98bc"/>
 </g>
 <rect x="560" y="596" width="12" height="12" rx="6" fill="#ff98bc"/>
 <text x="581" y="608" fill="#faf7ff" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">Shell</text>
 <text x="782" y="608" fill="#bcb8d6" font-size="18" font-weight="600" text-anchor="end" letter-spacing="0">6.6%</text>
 <g clip-path="url(#bar)">
-<rect x="737.0363626254798" y="557" width="33.76023837052956" height="16" rx="0" fill="#55e0c2"/>
+<rect x="737.1239777822885" y="557" width="33.716066508087444" height="16" rx="0" fill="#55e0c2"/>
 </g>
 <rect x="36" y="628" width="12" height="12" rx="6" fill="#55e0c2"/>
 <text x="57" y="640" fill="#faf7ff" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">Go</text>
 <text x="258" y="640" fill="#bcb8d6" font-size="18" font-weight="600" text-anchor="end" letter-spacing="0">4.4%</text>
 <g clip-path="url(#bar)">
-<rect x="770.7966009960094" y="557" width="11.655175152640878" height="16" rx="0" fill="#ffc477"/>
+<rect x="770.840044290376" y="557" width="11.639925533016429" height="16" rx="0" fill="#ffc477"/>
 </g>
 <rect x="298" y="628" width="12" height="12" rx="6" fill="#ffc477"/>
 <text x="319" y="640" fill="#faf7ff" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">HTML</text>
 <text x="520" y="640" fill="#bcb8d6" font-size="18" font-weight="600" text-anchor="end" letter-spacing="0">1.5%</text>
 <g clip-path="url(#bar)">
-<rect x="782.4517761486502" y="557" width="21.548223851349743" height="16" rx="0" fill="#92a1ce"/>
+<rect x="782.4799698233925" y="557" width="21.520030176607662" height="16" rx="0" fill="#92a1ce"/>
 </g>
 <rect x="560" y="628" width="12" height="12" rx="6" fill="#92a1ce"/>
 <text x="581" y="640" fill="#faf7ff" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">Other</text>
@@ -154,7 +154,7 @@
 <text x="420" y="744" fill="#63ccff" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0">7 days</text>
 <text x="420" y="775" fill="#bcb8d6" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0">Longest streak</text>
 <rect x="556" y="707" width="248" height="89" rx="16" fill="#26203e"/>
-<text x="680" y="744" fill="#ff98bc" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0">504</text>
+<text x="680" y="744" fill="#ff98bc" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0">505</text>
 <text x="680" y="775" fill="#bcb8d6" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0">Contributions</text>
 <rect x="36.0" y="864" width="11.7" height="9.5" rx="2" fill="#2a2541"/>
 <rect x="36.0" y="876" width="11.7" height="9.5" rx="2" fill="#2a2541"/>
