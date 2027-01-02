@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="1484" viewBox="0 0 800 1484" role="img">
+<title>Languages, contribution activity and milestones</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#26193d"/><stop offset=".5" stop-color="#141326"/><stop offset="1" stop-color="#191a35"/></linearGradient>
+<linearGradient id="neon"><stop stop-color="#fc92cd"/><stop offset=".45" stop-color="#b783ff"/><stop offset="1" stop-color="#51e9ff"/></linearGradient>
+<linearGradient id="steel" x2="0" y2="1"><stop stop-color="white"/><stop offset=".6" stop-color="#f5ecff"/><stop offset="1" stop-color="#be93ff"/></linearGradient>
+<radialGradient id="haze"><stop stop-color="#884cef" stop-opacity=".42"/><stop offset="1" stop-color="#8749de" stop-opacity="0"/></radialGradient>
+<radialGradient id="sky" cx=".81" cy=".85" r=".87"><stop stop-color="#ff8ab8"/><stop offset=".31" stop-color="#782bb3"/><stop offset=".68" stop-color="#321e67"/><stop offset="1" stop-color="#111124"/></radialGradient>
+<clipPath id="face"><circle cx="643" cy="152" r="96"/></clipPath>
+<clipPath id="top"><rect width="800" height="342" rx="28"/></clipPath>
+<style>text{font-family:"Segoe UI",Arial,sans-serif}.code{font-family:"DejaVu Sans Mono",monospace}.turn{transform-origin:643px 152px;animation:spin 28s linear infinite}.pulse{animation:pulse 2.8s ease-in-out infinite alternate}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{to{opacity:.28}}@media(prefers-reduced-motion:reduce){.turn,.pulse{animation:none}}</style>
+</defs>
+<rect x="1" y="1" width="798" height="386" rx="26" fill="url(#bg)" stroke="#574170"/>
+<rect x="31" y="31" width="6" height="28" rx="3" fill="url(#neon)" stroke="none"/>
+<text x="52" y="55" fill="#faf6ff" font-size="29" font-weight="700" text-anchor="start" >Most used languages</text>
+<text x="762" y="52" fill="#c6a2ff" font-size="17" font-weight="600" text-anchor="end" class="code" letter-spacing="2">04</text>
+<circle cx="176" cy="222" r="162" fill="url(#haze)" />
+{{languages}}
+<text x="176" y="195" fill="#faf6ff" font-size="25" font-weight="600" text-anchor="middle" >{{top}}</text>
+<text x="176" y="244" fill="#c6a2ff" font-size="39" font-weight="700" text-anchor="middle" >{{percent}}</text>
+<text x="176" y="273" fill="#c9c4e3" font-size="17" font-weight="600" text-anchor="middle" >of code bytes</text>
+<rect x="1" y="405" width="798" height="375" rx="26" fill="url(#bg)" stroke="#574170"/>
+<rect x="31" y="435" width="6" height="28" rx="3" fill="url(#neon)" stroke="none"/>
+<text x="52" y="459" fill="#faf6ff" font-size="29" font-weight="700" text-anchor="start" >Contribution activity</text>
+<text x="762" y="456" fill="#c6a2ff" font-size="17" font-weight="600" text-anchor="end" class="code" letter-spacing="2">05</text>
+{{calendar}}
+<path d="{{line}}V601H34Z" fill="#a668fe" opacity=".15"/>
+<path d="{{line}}" fill="none" stroke="url(#neon)" stroke-width="4" stroke-linejoin="round"/>
+<text x="35" y="501" fill="#6feaff" font-size="22" font-weight="700" text-anchor="start" >{{total}}</text>
+<text x="765" y="501" fill="#c9c4e3" font-size="22" font-weight="600" text-anchor="end" >{{active}}</text>
+<text x="35" y="752" fill="#c9c4e3" font-size="18" font-weight="500" text-anchor="start" >{{dates}}</text>
+<text x="766" y="752" fill="#c9c4e3" font-size="17" font-weight="500" text-anchor="end" >Weekly totals  /  Daily activity</text>
+<rect x="1" y="798" width="798" height="286" rx="26" fill="url(#bg)" stroke="#574170"/>
+<rect x="31" y="828" width="6" height="28" rx="3" fill="url(#neon)" stroke="none"/>
+<text x="52" y="852" fill="#faf6ff" font-size="29" font-weight="700" text-anchor="start" >Contribution streak</text>
+<text x="762" y="849" fill="#c6a2ff" font-size="17" font-weight="600" text-anchor="end" class="code" letter-spacing="2">06</text>
+<circle cx="400" cy="954" r="133" fill="url(#haze)" />
+<circle cx="500.0" cy="954.0" r="2.4" fill="#c6a2ff" />
+<circle cx="499.14" cy="967.05" r="2.4" fill="#c6a2ff" />
+<circle cx="496.59" cy="979.88" r="2.4" fill="#c6a2ff" />
+<circle cx="492.39" cy="992.27" r="2.4" fill="#c6a2ff" />
+<circle cx="486.6" cy="1004.0" r="2.4" fill="#c6a2ff" />
+<circle cx="479.34" cy="1014.88" r="2.4" fill="#c6a2ff" />
+<circle cx="470.71" cy="1024.71" r="2.4" fill="#c6a2ff" />
+<circle cx="460.88" cy="1033.34" r="2.4" fill="#c6a2ff" />
+<circle cx="450.0" cy="1040.6" r="2.4" fill="#c6a2ff" />
+<circle cx="438.27" cy="1046.39" r="2.4" fill="#c6a2ff" />
+<circle cx="425.88" cy="1050.59" r="2.4" fill="#c6a2ff" />
+<circle cx="413.05" cy="1053.14" r="2.4" fill="#c6a2ff" />
+<circle cx="400.0" cy="1054.0" r="2.4" fill="#c6a2ff" />
+<circle cx="386.95" cy="1053.14" r="2.4" fill="#c6a2ff" />
+<circle cx="374.12" cy="1050.59" r="2.4" fill="#c6a2ff" />
+<circle cx="361.73" cy="1046.39" r="2.4" fill="#c6a2ff" />
+<circle cx="350.0" cy="1040.6" r="2.4" fill="#c6a2ff" />
+<circle cx="339.12" cy="1033.34" r="2.4" fill="#c6a2ff" />
+<circle cx="329.29" cy="1024.71" r="2.4" fill="#c6a2ff" />
+<circle cx="320.66" cy="1014.88" r="2.4" fill="#c6a2ff" />
+<circle cx="313.4" cy="1004.0" r="2.4" fill="#c6a2ff" />
+<circle cx="307.61" cy="992.27" r="2.4" fill="#c6a2ff" />
+<circle cx="303.41" cy="979.88" r="2.4" fill="#c6a2ff" />
+<circle cx="300.86" cy="967.05" r="2.4" fill="#c6a2ff" />
+<circle cx="300.0" cy="954.0" r="2.4" fill="#c6a2ff" />
+<circle cx="300.86" cy="940.95" r="2.4" fill="#c6a2ff" />
+<circle cx="303.41" cy="928.12" r="2.4" fill="#c6a2ff" />
+<circle cx="307.61" cy="915.73" r="2.4" fill="#c6a2ff" />
+<circle cx="313.4" cy="904.0" r="2.4" fill="#c6a2ff" />
+<circle cx="320.66" cy="893.12" r="2.4" fill="#c6a2ff" />
+<circle cx="329.29" cy="883.29" r="2.4" fill="#c6a2ff" />
+<circle cx="339.12" cy="874.66" r="2.4" fill="#c6a2ff" />
+<circle cx="350.0" cy="867.4" r="2.4" fill="#c6a2ff" />
+<circle cx="361.73" cy="861.61" r="2.4" fill="#c6a2ff" />
+<circle cx="374.12" cy="857.41" r="2.4" fill="#c6a2ff" />
+<circle cx="386.95" cy="854.86" r="2.4" fill="#c6a2ff" />
+<circle cx="400.0" cy="854.0" r="2.4" fill="#c6a2ff" />
+<circle cx="413.05" cy="854.86" r="2.4" fill="#c6a2ff" />
+<circle cx="425.88" cy="857.41" r="2.4" fill="#c6a2ff" />
+<circle cx="438.27" cy="861.61" r="2.4" fill="#c6a2ff" />
+<circle cx="450.0" cy="867.4" r="2.4" fill="#c6a2ff" />
+<circle cx="460.88" cy="874.66" r="2.4" fill="#c6a2ff" />
+<circle cx="470.71" cy="883.29" r="2.4" fill="#c6a2ff" />
+<circle cx="479.34" cy="893.12" r="2.4" fill="#c6a2ff" />
+<circle cx="486.6" cy="904.0" r="2.4" fill="#c6a2ff" />
+<circle cx="492.39" cy="915.73" r="2.4" fill="#c6a2ff" />
+<circle cx="496.59" cy="928.12" r="2.4" fill="#c6a2ff" />
+<circle cx="499.14" cy="940.95" r="2.4" fill="#c6a2ff" />
+<circle cx="400" cy="954" r="85" fill="none" stroke="url(#neon)" stroke-width="8"/>
+<text x="400" y="965" fill="#faf6ff" font-size="55" font-weight="800" text-anchor="middle" >{{current}}</text>
+<text x="400" y="995" fill="#6feaff" font-size="16" font-weight="700" text-anchor="middle" >DAY STREAK</text>
+<rect x="42" y="898" width="232" height="117" rx="20" fill="#27203d" stroke="#504567"/>
+<text x="158" y="948" fill="#ff94cf" font-size="32" font-weight="700" text-anchor="middle" >{{longest}}</text>
+<text x="158" y="986" fill="#c9c4e3" font-size="21" font-weight="600" text-anchor="middle" >Longest streak</text>
+<rect x="526" y="898" width="232" height="117" rx="20" fill="#27203d" stroke="#504567"/>
+<text x="642" y="948" fill="#6feaff" font-size="32" font-weight="700" text-anchor="middle" >{{week}}</text>
+<text x="642" y="986" fill="#c9c4e3" font-size="21" font-weight="600" text-anchor="middle" >Last 7 days</text>
+<rect x="1" y="1102" width="798" height="381" rx="26" fill="url(#bg)" stroke="#574170"/>
+<rect x="31" y="1132" width="6" height="28" rx="3" fill="url(#neon)" stroke="none"/>
+<text x="52" y="1156" fill="#faf6ff" font-size="29" font-weight="700" text-anchor="start" >Trophy case</text>
+<text x="762" y="1153" fill="#c6a2ff" font-size="17" font-weight="600" text-anchor="end" class="code" letter-spacing="2">07</text>
+<rect x="39" y="1180" width="232" height="132" rx="18" fill="#27213e" stroke="#493b62"/>
+<circle cx="88" cy="1232" r="31" fill="#ffd487" opacity=".13"/>
+<circle cx="88" cy="1232" r="25" fill="none" stroke="#ffd487" stroke-width="2"/>
+<path d="M12 2L15 9 22 10 17 15 18 22 12 18 6 22 7 15 2 10 9 9Z" transform="translate(74 1218) scale(1.16)" fill="none" stroke="#ffd487" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="187" y="1244" fill="#ffd487" font-size="33" font-weight="700" text-anchor="middle" >{{stars}}</text>
+<text x="155" y="1282" fill="#faf6ff" font-size="19" font-weight="600" text-anchor="middle" >Stars</text>
+<rect x="75" y="1296" width="160" height="4" rx="2" fill="#443953" stroke="none"/>
+<rect x="75" y="1296" width="{{starsWidth}}" height="4" rx="2" fill="#ffd487" stroke="none"/>
+<rect x="284" y="1180" width="232" height="132" rx="18" fill="#27213e" stroke="#493b62"/>
+<circle cx="333" cy="1232" r="31" fill="#6feaff" opacity=".13"/>
+<circle cx="333" cy="1232" r="25" fill="none" stroke="#6feaff" stroke-width="2"/>
+<path d="M1 12H7M17 12H23M7 12a5 5 0 1 0 10 0a5 5 0 1 0-10 0" transform="translate(319 1218) scale(1.16)" fill="none" stroke="#6feaff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="432" y="1244" fill="#6feaff" font-size="33" font-weight="700" text-anchor="middle" >{{commits}}</text>
+<text x="400" y="1282" fill="#faf6ff" font-size="19" font-weight="600" text-anchor="middle" >Indexed commits</text>
+<rect x="320" y="1296" width="160" height="4" rx="2" fill="#443953" stroke="none"/>
+<rect x="320" y="1296" width="{{commitsWidth}}" height="4" rx="2" fill="#6feaff" stroke="none"/>
+<rect x="529" y="1180" width="232" height="132" rx="18" fill="#27213e" stroke="#493b62"/>
+<circle cx="578" cy="1232" r="31" fill="#ff94cf" opacity=".13"/>
+<circle cx="578" cy="1232" r="25" fill="none" stroke="#ff94cf" stroke-width="2"/>
+<path d="M5 7V10L12 14 19 10V7M12 14V17M3 5a2 2 0 1 0 4 0a2 2 0 1 0-4 0M17 5a2 2 0 1 0 4 0a2 2 0 1 0-4 0M10 19a2 2 0 1 0 4 0a2 2 0 1 0-4 0" transform="translate(564 1218) scale(1.16)" fill="none" stroke="#ff94cf" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="677" y="1244" fill="#ff94cf" font-size="33" font-weight="700" text-anchor="middle" >{{forks}}</text>
+<text x="645" y="1282" fill="#faf6ff" font-size="19" font-weight="600" text-anchor="middle" >Forks</text>
+<rect x="565" y="1296" width="160" height="4" rx="2" fill="#443953" stroke="none"/>
+<rect x="565" y="1296" width="{{forksWidth}}" height="4" rx="2" fill="#ff94cf" stroke="none"/>
+<rect x="39" y="1324" width="232" height="132" rx="18" fill="#27213e" stroke="#493b62"/>
+<circle cx="88" cy="1376" r="31" fill="#c6a2ff" opacity=".13"/>
+<circle cx="88" cy="1376" r="25" fill="none" stroke="#c6a2ff" stroke-width="2"/>
+<path d="M3 21Q3 10 16 15L18 21M6 7a4 4 0 1 0 8 0a4 4 0 1 0-8 0M17 9H23M20 6V12" transform="translate(74 1362) scale(1.16)" fill="none" stroke="#c6a2ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="187" y="1388" fill="#c6a2ff" font-size="33" font-weight="700" text-anchor="middle" >{{followers}}</text>
+<text x="155" y="1426" fill="#faf6ff" font-size="19" font-weight="600" text-anchor="middle" >Followers</text>
+<rect x="75" y="1440" width="160" height="4" rx="2" fill="#443953" stroke="none"/>
+<rect x="75" y="1440" width="{{followersWidth}}" height="4" rx="2" fill="#c6a2ff" stroke="none"/>
+<rect x="284" y="1324" width="232" height="132" rx="18" fill="#27213e" stroke="#493b62"/>
+<circle cx="333" cy="1376" r="31" fill="#67e3ba" opacity=".13"/>
+<circle cx="333" cy="1376" r="25" fill="none" stroke="#67e3ba" stroke-width="2"/>
+<path d="M4 19V5Q4 3 6 3H19V21H6Q2 19 6 17H19M9 7H14" transform="translate(319 1362) scale(1.16)" fill="none" stroke="#67e3ba" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="432" y="1388" fill="#67e3ba" font-size="33" font-weight="700" text-anchor="middle" >{{publicRepos}}</text>
+<text x="400" y="1426" fill="#faf6ff" font-size="19" font-weight="600" text-anchor="middle" >Public repos</text>
+<rect x="320" y="1440" width="160" height="4" rx="2" fill="#443953" stroke="none"/>
+<rect x="320" y="1440" width="{{publicReposWidth}}" height="4" rx="2" fill="#67e3ba" stroke="none"/>
+<rect x="529" y="1324" width="232" height="132" rx="18" fill="#27213e" stroke="#493b62"/>
+<circle cx="578" cy="1376" r="31" fill="#ffa985" opacity=".13"/>
+<circle cx="578" cy="1376" r="25" fill="none" stroke="#ffa985" stroke-width="2"/>
+<path d="M5 3V21M13 6H18V20M15 3L12 6 15 9" transform="translate(564 1362) scale(1.16)" fill="none" stroke="#ffa985" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="677" y="1388" fill="#ffa985" font-size="33" font-weight="700" text-anchor="middle" >{{prs}}</text>
+<text x="645" y="1426" fill="#faf6ff" font-size="19" font-weight="600" text-anchor="middle" >Pull requests</text>
+<rect x="565" y="1440" width="160" height="4" rx="2" fill="#443953" stroke="none"/>
+<rect x="565" y="1440" width="{{prsWidth}}" height="4" rx="2" fill="#ffa985" stroke="none"/>
+</svg>

@@ -5,7 +5,10 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'scripts/profile.py'
+      - 'scripts/profile.rs'
+      - 'scripts/templates/**'
+      - 'Cargo.toml'
+      - 'Cargo.lock'
       - '.github/workflows/profile.yml'
 permissions:
   contents: write
@@ -17,10 +20,11 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+      - run: cargo test --locked
       - name: Render public stats
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/profile.py
+        run: cargo run --locked --bin profile
       - name: Publish changed card
         run: |
           git add assets/overview.svg assets/activity.svg
