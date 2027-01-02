@@ -8,7 +8,25 @@
 <radialGradient id="sky" cx=".81" cy=".85" r=".87"><stop stop-color="#ff8ab8"/><stop offset=".31" stop-color="#782bb3"/><stop offset=".68" stop-color="#321e67"/><stop offset="1" stop-color="#111124"/></radialGradient>
 <clipPath id="face"><circle cx="643" cy="152" r="96"/></clipPath>
 <clipPath id="top"><rect width="800" height="342" rx="28"/></clipPath>
-<style>text{font-family:"Segoe UI",Arial,sans-serif}.code{font-family:"DejaVu Sans Mono",monospace}.turn{transform-origin:643px 152px;animation:spin 28s linear infinite}.pulse{animation:pulse 2.8s ease-in-out infinite alternate}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{to{opacity:.28}}@media(prefers-reduced-motion:reduce){.turn,.pulse{animation:none}}</style>
+<style>text{font-family:"Segoe UI",Arial,sans-serif}.code{font-family:"DejaVu Sans Mono",monospace}.turn{transform-origin:643px 152px;animation:spin 28s linear infinite}.pulse{animation:pulse 2.8s ease-in-out infinite alternate}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{to{opacity:.28}}@media(prefers-reduced-motion:reduce){.turn,.pulse{animation:none}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes bob{50%{transform:translateY(-6px)}}
+@keyframes glow{50%{opacity:.32}}
+
+circle[fill="#ddcaff"],rect[width="3"][height="4"]{animation:glow 3s ease-in-out infinite}
+circle:nth-child(3n),rect:nth-child(3n),path.pulse:nth-child(3n){animation-delay:-1s}
+circle:nth-child(5n),rect:nth-child(5n){animation-delay:-2s}
+#headphones{animation:bob 3.4s ease-in-out infinite}
+#headphones rect[fill="#6feaff"]{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+@keyframes blink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.1)}}
+text[x="634"],circle[r="10"][cx="724"]{animation:glow 1.5s infinite}
+path[stroke-linecap="round"]{animation:glow 4s ease-in-out infinite}
+path[stroke-linecap="round"]:nth-child(odd){animation-delay:-2s}
+#meteor{animation:fly 6s ease-in infinite}
+@keyframes fly{0%{transform:translate(0,0);opacity:0}6%{opacity:1}20%,100%{transform:translate(-251px,84px);opacity:0}}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
 </defs>
 <g clip-path="url(#top)">
 <rect x="0" y="0" width="800" height="342" rx="0" fill="url(#sky)" stroke="none"/>
@@ -87,6 +105,7 @@
 <circle cx="506" cy="23" r="1" fill="#ddcaff" />
 <circle cx="265" cy="16" r="1.4" fill="#ddcaff" />
 <circle cx="623" cy="193" r="1" fill="#ddcaff" />
+<path id="meteor" d="M501 6l-58 21 11-7Z" fill="#ffdafa" opacity="0"/>
 <path d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10" fill="#faf6ff" class="pulse" transform="translate(405 43) scale(0.95)"/>
 <path d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10" fill="#faf6ff" class="pulse" transform="translate(471 129) scale(0.95)"/>
 <path d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10" fill="#faf6ff" class="pulse" transform="translate(49 252) scale(0.95)"/>
@@ -469,6 +488,7 @@
 <text x="195" y="598" fill="#faf6ff" font-size="23" font-weight="600" text-anchor="start" >Kindergarten</text>
 <text x="37" y="643" fill="#c6a2ff" font-size="22" font-weight="600" text-anchor="start" >I build</text>
 <text x="195" y="643" fill="#faf6ff" font-size="23" font-weight="600" text-anchor="start" >Telegram bots, C++ libraries and web apps.</text>
+<g id="headphones">
 <rect x="563" y="435" width="11" height="11" rx="0" fill="#a084de" stroke="none"/>
 <rect x="574" y="435" width="11" height="11" rx="0" fill="#a084de" stroke="none"/>
 <rect x="684" y="435" width="11" height="11" rx="0" fill="#a084de" stroke="none"/>
@@ -597,6 +617,7 @@
 <rect x="662" y="534" width="11" height="11" rx="0" fill="#a084de" stroke="none"/>
 <rect x="673" y="534" width="11" height="11" rx="0" fill="#a084de" stroke="none"/>
 <rect x="684" y="534" width="11" height="11" rx="0" fill="#a084de" stroke="none"/>
+</g>
 <rect x="533" y="537" width="203" height="63" rx="10" fill="#423567" stroke="#ae94ea"/>
 <text x="634" y="579" fill="#6feaff" font-size="32" font-weight="600" text-anchor="middle" >&gt;_</text>
 <rect x="520" y="598" width="229" height="7" rx="3" fill="#c6a2ff" stroke="none"/>

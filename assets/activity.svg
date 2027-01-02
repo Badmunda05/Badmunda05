@@ -8,7 +8,30 @@
 <radialGradient id="sky" cx=".81" cy=".85" r=".87"><stop stop-color="#ff8ab8"/><stop offset=".31" stop-color="#782bb3"/><stop offset=".68" stop-color="#321e67"/><stop offset="1" stop-color="#111124"/></radialGradient>
 <clipPath id="face"><circle cx="643" cy="152" r="96"/></clipPath>
 <clipPath id="top"><rect width="800" height="342" rx="28"/></clipPath>
-<style>text{font-family:"Segoe UI",Arial,sans-serif}.code{font-family:"DejaVu Sans Mono",monospace}.turn{transform-origin:643px 152px;animation:spin 28s linear infinite}.pulse{animation:pulse 2.8s ease-in-out infinite alternate}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{to{opacity:.28}}@media(prefers-reduced-motion:reduce){.turn,.pulse{animation:none}}</style>
+<style>text{font-family:"Segoe UI",Arial,sans-serif}.code{font-family:"DejaVu Sans Mono",monospace}.turn{transform-origin:643px 152px;animation:spin 28s linear infinite}.pulse{animation:pulse 2.8s ease-in-out infinite alternate}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{to{opacity:.28}}@media(prefers-reduced-motion:reduce){.turn,.pulse{animation:none}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes bob{50%{transform:translateY(-6px)}}
+@keyframes glow{50%{opacity:.32}}
+
+circle[r="112"]{transform-origin:176px 222px;animation:spinChart 40s linear infinite}
+@keyframes spinChart{from{transform:rotate(-90deg)}to{transform:rotate(270deg)}}
+rect[x="482"]:not([width="177"]),rect[height="4"]:not([width="160"]){transform-box:fill-box;transform-origin:left;animation:grow 1.4s ease-out}
+@keyframes grow{from{transform:scaleX(0)}}
+circle[cx="352"],circle[r="2.4"]{animation:glow 2.2s ease-in-out infinite}
+circle:nth-child(3n){animation-delay:-1s}
+circle:nth-child(3n+1){animation-delay:-1.6s}
+#tracer{animation:trace 5s linear infinite}
+@keyframes trace{to{stroke-dashoffset:-105}}
+rect[width="11.3"]:not([fill="#362b50"]){animation:glow 4s infinite}
+rect[width="11.3"]:nth-child(4n){animation-delay:-1s}
+rect[width="11.3"]:nth-child(4n+1){animation-delay:-2s}
+rect[width="11.3"]:nth-child(4n+2){animation-delay:-3s}
+#orbit{transform-origin:400px 954px;animation:spin 6s linear infinite}
+circle[r="25"],text[y="965"]{transform-origin:center;transform-box:fill-box;animation:beat 2.4s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.1)}}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
 </defs>
 <rect x="1" y="1" width="798" height="386" rx="26" fill="url(#bg)" stroke="#574170"/>
 <rect x="31" y="31" width="6" height="28" rx="3" fill="url(#neon)" stroke="none"/>
@@ -428,6 +451,7 @@
 
 <path d="M34.0 593.0 L48.1 593.0 L62.1 593.0 L76.2 593.0 L90.2 593.0 L104.3 593.0 L118.3 593.0 L132.4 593.0 L146.5 593.0 L160.5 593.0 L174.6 593.0 L188.6 593.0 L202.7 593.0 L216.8 592.5 L230.8 593.0 L244.9 593.0 L258.9 593.0 L273.0 592.5 L287.0 592.5 L301.1 577.0 L315.2 542.3 L329.2 566.6 L343.3 592.0 L357.3 589.9 L371.4 587.8 L385.4 593.0 L399.5 593.0 L413.6 593.0 L427.6 593.0 L441.7 593.0 L455.7 593.0 L469.8 593.0 L483.8 593.0 L497.9 593.0 L512.0 593.0 L526.0 519.0 L540.1 592.5 L554.1 592.5 L568.2 592.0 L582.2 588.3 L596.3 585.8 L610.4 591.4 L624.4 589.4 L638.5 593.0 L652.5 590.4 L666.6 592.5 L680.7 586.8 L694.7 590.9 L708.8 582.7 L722.8 593.0 L736.9 592.0 L750.9 578.5 L765.0 565.1V601H34Z" fill="#a668fe" opacity=".15"/>
 <path d="M34.0 593.0 L48.1 593.0 L62.1 593.0 L76.2 593.0 L90.2 593.0 L104.3 593.0 L118.3 593.0 L132.4 593.0 L146.5 593.0 L160.5 593.0 L174.6 593.0 L188.6 593.0 L202.7 593.0 L216.8 592.5 L230.8 593.0 L244.9 593.0 L258.9 593.0 L273.0 592.5 L287.0 592.5 L301.1 577.0 L315.2 542.3 L329.2 566.6 L343.3 592.0 L357.3 589.9 L371.4 587.8 L385.4 593.0 L399.5 593.0 L413.6 593.0 L427.6 593.0 L441.7 593.0 L455.7 593.0 L469.8 593.0 L483.8 593.0 L497.9 593.0 L512.0 593.0 L526.0 519.0 L540.1 592.5 L554.1 592.5 L568.2 592.0 L582.2 588.3 L596.3 585.8 L610.4 591.4 L624.4 589.4 L638.5 593.0 L652.5 590.4 L666.6 592.5 L680.7 586.8 L694.7 590.9 L708.8 582.7 L722.8 593.0 L736.9 592.0 L750.9 578.5 L765.0 565.1" fill="none" stroke="url(#neon)" stroke-width="4" stroke-linejoin="round"/>
+<path id="tracer" d="M34.0 593.0 L48.1 593.0 L62.1 593.0 L76.2 593.0 L90.2 593.0 L104.3 593.0 L118.3 593.0 L132.4 593.0 L146.5 593.0 L160.5 593.0 L174.6 593.0 L188.6 593.0 L202.7 593.0 L216.8 592.5 L230.8 593.0 L244.9 593.0 L258.9 593.0 L273.0 592.5 L287.0 592.5 L301.1 577.0 L315.2 542.3 L329.2 566.6 L343.3 592.0 L357.3 589.9 L371.4 587.8 L385.4 593.0 L399.5 593.0 L413.6 593.0 L427.6 593.0 L441.7 593.0 L455.7 593.0 L469.8 593.0 L483.8 593.0 L497.9 593.0 L512.0 593.0 L526.0 519.0 L540.1 592.5 L554.1 592.5 L568.2 592.0 L582.2 588.3 L596.3 585.8 L610.4 591.4 L624.4 589.4 L638.5 593.0 L652.5 590.4 L666.6 592.5 L680.7 586.8 L694.7 590.9 L708.8 582.7 L722.8 593.0 L736.9 592.0 L750.9 578.5 L765.0 565.1" pathLength="100" fill="none" stroke="#fff" opacity=".9" stroke-dasharray="5 100" stroke-width="4" stroke-linecap="round"/>
 <text x="35" y="501" fill="#6feaff" font-size="22" font-weight="700" text-anchor="start" >507 contributions</text>
 <text x="765" y="501" fill="#c9c4e3" font-size="22" font-weight="600" text-anchor="end" >55 active days</text>
 <text x="35" y="752" fill="#c9c4e3" font-size="18" font-weight="500" text-anchor="start" >2026-01-02   —   2027-01-02</text>
@@ -486,6 +510,7 @@
 <circle cx="496.59" cy="928.12" r="2.4" fill="#c6a2ff" />
 <circle cx="499.14" cy="940.95" r="2.4" fill="#c6a2ff" />
 <circle cx="400" cy="954" r="85" fill="none" stroke="url(#neon)" stroke-width="8"/>
+<circle id="orbit" cx="400" cy="869" r="7" fill="#fff"/>
 <text x="400" y="965" fill="#faf6ff" font-size="55" font-weight="800" text-anchor="middle" >3</text>
 <text x="400" y="995" fill="#6feaff" font-size="16" font-weight="700" text-anchor="middle" >DAY STREAK</text>
 <rect x="42" y="898" width="232" height="117" rx="20" fill="#27203d" stroke="#504567"/>

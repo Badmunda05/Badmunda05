@@ -8,7 +8,18 @@
 <radialGradient id="sky" cx=".81" cy=".85" r=".87"><stop stop-color="#ff8ab8"/><stop offset=".31" stop-color="#782bb3"/><stop offset=".68" stop-color="#321e67"/><stop offset="1" stop-color="#111124"/></radialGradient>
 <clipPath id="face"><circle cx="643" cy="152" r="96"/></clipPath>
 <clipPath id="top"><rect width="800" height="342" rx="28"/></clipPath>
-<style>text{font-family:"Segoe UI",Arial,sans-serif}.code{font-family:"DejaVu Sans Mono",monospace}.turn{transform-origin:643px 152px;animation:spin 28s linear infinite}.pulse{animation:pulse 2.8s ease-in-out infinite alternate}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{to{opacity:.28}}@media(prefers-reduced-motion:reduce){.turn,.pulse{animation:none}}</style>
+<style>text{font-family:"Segoe UI",Arial,sans-serif}.code{font-family:"DejaVu Sans Mono",monospace}.turn{transform-origin:643px 152px;animation:spin 28s linear infinite}.pulse{animation:pulse 2.8s ease-in-out infinite alternate}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{to{opacity:.28}}@media(prefers-reduced-motion:reduce){.turn,.pulse{animation:none}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes bob{50%{transform:translateY(-6px)}}
+@keyframes glow{50%{opacity:.32}}
+
+circle[r="6"]{animation:glow 2s infinite}
+circle[cx="52"]{animation-delay:-.5s}circle[cx="73"]{animation-delay:-1s}
+text[y="130"]{animation:bob 4s ease-in-out infinite}
+#cursor{animation:glow 1s steps(2) infinite}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
 </defs>
 <rect x="1" y="1" width="798" height="168" rx="24" fill="url(#bg)" stroke="#634b85"/>
 <circle cx="31" cy="28" r="6" fill="#ff94cf" />
@@ -17,4 +28,5 @@
 <text x="759" y="35" fill="#c6a2ff" font-size="18" font-weight="600" text-anchor="end" class="code">@Badmunda05</text>
 <text x="400" y="88" fill="#faf6ff" font-size="31" font-weight="700" text-anchor="middle" >I’m not a hacker.</text>
 <text x="400" y="130" fill="url(#neon)" font-size="29" font-weight="700" text-anchor="middle" >I’ve just got the skills and the vibe.</text>
+<rect id="cursor" x="531" y="63" width="3" height="29" fill="#6feaff"/>
 </svg>

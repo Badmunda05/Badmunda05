@@ -8,7 +8,30 @@
 <radialGradient id="sky" cx=".81" cy=".85" r=".87"><stop stop-color="#ff8ab8"/><stop offset=".31" stop-color="#782bb3"/><stop offset=".68" stop-color="#321e67"/><stop offset="1" stop-color="#111124"/></radialGradient>
 <clipPath id="face"><circle cx="643" cy="152" r="96"/></clipPath>
 <clipPath id="top"><rect width="800" height="342" rx="28"/></clipPath>
-<style>text{font-family:"Segoe UI",Arial,sans-serif}.code{font-family:"DejaVu Sans Mono",monospace}.turn{transform-origin:643px 152px;animation:spin 28s linear infinite}.pulse{animation:pulse 2.8s ease-in-out infinite alternate}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{to{opacity:.28}}@media(prefers-reduced-motion:reduce){.turn,.pulse{animation:none}}</style>
+<style>text{font-family:"Segoe UI",Arial,sans-serif}.code{font-family:"DejaVu Sans Mono",monospace}.turn{transform-origin:643px 152px;animation:spin 28s linear infinite}.pulse{animation:pulse 2.8s ease-in-out infinite alternate}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{to{opacity:.28}}@media(prefers-reduced-motion:reduce){.turn,.pulse{animation:none}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes bob{50%{transform:translateY(-6px)}}
+@keyframes glow{50%{opacity:.32}}
+
+circle[r="112"]{transform-origin:176px 222px;animation:spinChart 40s linear infinite}
+@keyframes spinChart{from{transform:rotate(-90deg)}to{transform:rotate(270deg)}}
+rect[x="482"]:not([width="177"]),rect[height="4"]:not([width="160"]){transform-box:fill-box;transform-origin:left;animation:grow 1.4s ease-out}
+@keyframes grow{from{transform:scaleX(0)}}
+circle[cx="352"],circle[r="2.4"]{animation:glow 2.2s ease-in-out infinite}
+circle:nth-child(3n){animation-delay:-1s}
+circle:nth-child(3n+1){animation-delay:-1.6s}
+#tracer{animation:trace 5s linear infinite}
+@keyframes trace{to{stroke-dashoffset:-105}}
+rect[width="11.3"]:not([fill="#362b50"]){animation:glow 4s infinite}
+rect[width="11.3"]:nth-child(4n){animation-delay:-1s}
+rect[width="11.3"]:nth-child(4n+1){animation-delay:-2s}
+rect[width="11.3"]:nth-child(4n+2){animation-delay:-3s}
+#orbit{transform-origin:400px 954px;animation:spin 6s linear infinite}
+circle[r="25"],text[y="965"]{transform-origin:center;transform-box:fill-box;animation:beat 2.4s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.1)}}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
 </defs>
 <rect x="1" y="1" width="798" height="386" rx="26" fill="url(#bg)" stroke="#574170"/>
 <rect x="31" y="31" width="6" height="28" rx="3" fill="url(#neon)" stroke="none"/>
@@ -26,6 +49,7 @@
 {{calendar}}
 <path d="{{line}}V601H34Z" fill="#a668fe" opacity=".15"/>
 <path d="{{line}}" fill="none" stroke="url(#neon)" stroke-width="4" stroke-linejoin="round"/>
+<path id="tracer" d="{{line}}" pathLength="100" fill="none" stroke="#fff" opacity=".9" stroke-dasharray="5 100" stroke-width="4" stroke-linecap="round"/>
 <text x="35" y="501" fill="#6feaff" font-size="22" font-weight="700" text-anchor="start" >{{total}}</text>
 <text x="765" y="501" fill="#c9c4e3" font-size="22" font-weight="600" text-anchor="end" >{{active}}</text>
 <text x="35" y="752" fill="#c9c4e3" font-size="18" font-weight="500" text-anchor="start" >{{dates}}</text>
@@ -84,6 +108,7 @@
 <circle cx="496.59" cy="928.12" r="2.4" fill="#c6a2ff" />
 <circle cx="499.14" cy="940.95" r="2.4" fill="#c6a2ff" />
 <circle cx="400" cy="954" r="85" fill="none" stroke="url(#neon)" stroke-width="8"/>
+<circle id="orbit" cx="400" cy="869" r="7" fill="#fff"/>
 <text x="400" y="965" fill="#faf6ff" font-size="55" font-weight="800" text-anchor="middle" >{{current}}</text>
 <text x="400" y="995" fill="#6feaff" font-size="16" font-weight="700" text-anchor="middle" >DAY STREAK</text>
 <rect x="42" y="898" width="232" height="117" rx="20" fill="#27203d" stroke="#504567"/>
