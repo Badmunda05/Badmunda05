@@ -38,45 +38,45 @@ circle[r="25"],text[y="965"]{transform-origin:center;transform-box:fill-box;anim
 <text x="52" y="55" fill="#faf6ff" font-size="29" font-weight="700" text-anchor="start" >Most used languages</text>
 <text x="762" y="52" fill="#c6a2ff" font-size="17" font-weight="600" text-anchor="end" class="code" letter-spacing="2">04</text>
 <circle cx="176" cy="222" r="162" fill="url(#haze)" />
-<circle cx="176" cy="222" r="112" fill="none" stroke="#c6a2ff" stroke-width="24" pathLength="100" stroke-dasharray="54.709 100" stroke-dashoffset="0.000" transform="rotate(-90 176 222)"/>
+<circle cx="176" cy="222" r="112" fill="none" stroke="#c6a2ff" stroke-width="24" pathLength="100" stroke-dasharray="54.528 100" stroke-dashoffset="0.000" transform="rotate(-90 176 222)"/>
 <circle cx="352" cy="106" r="6" fill="#c6a2ff"/>
 <text x="371" y="113" fill="#faf6ff" font-size="21" font-weight="600" text-anchor="start">C++</text>
 <rect x="482" y="96" width="177" height="13" rx="6" fill="#3b3355"/>
-<rect x="482" y="96" width="97.3299" height="13" rx="6" fill="#c6a2ff"/>
-<text x="762" y="113" fill="#c6a2ff" font-size="21" font-weight="600" text-anchor="end">55.0%</text>
-<circle cx="176" cy="222" r="112" fill="none" stroke="#6feaff" stroke-width="24" pathLength="100" stroke-dasharray="29.471 100" stroke-dashoffset="-54.989" transform="rotate(-90 176 222)"/>
+<rect x="482" y="96" width="97.0106" height="13" rx="6" fill="#c6a2ff"/>
+<text x="762" y="113" fill="#c6a2ff" font-size="21" font-weight="600" text-anchor="end">54.8%</text>
+<circle cx="176" cy="222" r="112" fill="none" stroke="#6feaff" stroke-width="24" pathLength="100" stroke-dasharray="29.243 100" stroke-dashoffset="-54.808" transform="rotate(-90 176 222)"/>
 <circle cx="352" cy="152" r="6" fill="#6feaff"/>
 <text x="371" y="159" fill="#faf6ff" font-size="21" font-weight="600" text-anchor="start">Python</text>
 <rect x="482" y="142" width="177" height="13" rx="6" fill="#3b3355"/>
-<rect x="482" y="142" width="52.6598" height="13" rx="6" fill="#6feaff"/>
-<text x="762" y="159" fill="#6feaff" font-size="21" font-weight="600" text-anchor="end">29.8%</text>
-<circle cx="176" cy="222" r="112" fill="none" stroke="#ff94cf" stroke-width="24" pathLength="100" stroke-dasharray="6.272 100" stroke-dashoffset="-84.740" transform="rotate(-90 176 222)"/>
+<rect x="482" y="142" width="52.2563" height="13" rx="6" fill="#6feaff"/>
+<text x="762" y="159" fill="#6feaff" font-size="21" font-weight="600" text-anchor="end">29.5%</text>
+<circle cx="176" cy="222" r="112" fill="none" stroke="#ff94cf" stroke-width="24" pathLength="100" stroke-dasharray="6.251 100" stroke-dashoffset="-84.332" transform="rotate(-90 176 222)"/>
 <circle cx="352" cy="198" r="6" fill="#ff94cf"/>
 <text x="371" y="205" fill="#faf6ff" font-size="21" font-weight="600" text-anchor="start">Shell</text>
 <rect x="482" y="188" width="177" height="13" rx="6" fill="#3b3355"/>
-<rect x="482" y="188" width="11.5975" height="13" rx="6" fill="#ff94cf"/>
-<text x="762" y="205" fill="#ff94cf" font-size="21" font-weight="600" text-anchor="end">6.6%</text>
-<circle cx="176" cy="222" r="112" fill="none" stroke="#50e8b0" stroke-width="24" pathLength="100" stroke-dasharray="4.110 100" stroke-dashoffset="-91.292" transform="rotate(-90 176 222)"/>
+<rect x="482" y="188" width="11.5594" height="13" rx="6" fill="#ff94cf"/>
+<text x="762" y="205" fill="#ff94cf" font-size="21" font-weight="600" text-anchor="end">6.5%</text>
+<circle cx="176" cy="222" r="112" fill="none" stroke="#50e8b0" stroke-width="24" pathLength="100" stroke-dasharray="4.096 100" stroke-dashoffset="-90.862" transform="rotate(-90 176 222)"/>
 <circle cx="352" cy="244" r="6" fill="#50e8b0"/>
 <text x="371" y="251" fill="#faf6ff" font-size="21" font-weight="600" text-anchor="start">Go</text>
 <rect x="482" y="234" width="177" height="13" rx="6" fill="#3b3355"/>
-<rect x="482" y="234" width="7.7705" height="13" rx="6" fill="#50e8b0"/>
+<rect x="482" y="234" width="7.7450" height="13" rx="6" fill="#50e8b0"/>
 <text x="762" y="251" fill="#50e8b0" font-size="21" font-weight="600" text-anchor="end">4.4%</text>
-<circle cx="176" cy="222" r="112" fill="none" stroke="#ffd487" stroke-width="24" pathLength="100" stroke-dasharray="1.236 100" stroke-dashoffset="-95.682" transform="rotate(-90 176 222)"/>
+<circle cx="176" cy="222" r="112" fill="none" stroke="#ffd487" stroke-width="24" pathLength="100" stroke-dasharray="1.379 100" stroke-dashoffset="-95.238" transform="rotate(-90 176 222)"/>
 <circle cx="352" cy="290" r="6" fill="#ffd487"/>
-<text x="371" y="297" fill="#faf6ff" font-size="21" font-weight="600" text-anchor="start">HTML</text>
+<text x="371" y="297" fill="#faf6ff" font-size="21" font-weight="600" text-anchor="start">Rust</text>
 <rect x="482" y="280" width="177" height="13" rx="6" fill="#3b3355"/>
 <rect x="482" y="280" width="3.0000" height="13" rx="6" fill="#ffd487"/>
-<text x="762" y="297" fill="#ffd487" font-size="21" font-weight="600" text-anchor="end">1.5%</text>
-<circle cx="176" cy="222" r="112" fill="none" stroke="#937cff" stroke-width="24" pathLength="100" stroke-dasharray="2.522 100" stroke-dashoffset="-97.198" transform="rotate(-90 176 222)"/>
+<text x="762" y="297" fill="#ffd487" font-size="21" font-weight="600" text-anchor="end">1.7%</text>
+<circle cx="176" cy="222" r="112" fill="none" stroke="#937cff" stroke-width="24" pathLength="100" stroke-dasharray="2.823 100" stroke-dashoffset="-96.897" transform="rotate(-90 176 222)"/>
 <circle cx="352" cy="336" r="6" fill="#937cff"/>
 <text x="371" y="343" fill="#faf6ff" font-size="21" font-weight="600" text-anchor="start">Other</text>
 <rect x="482" y="326" width="177" height="13" rx="6" fill="#3b3355"/>
-<rect x="482" y="326" width="4.9597" height="13" rx="6" fill="#937cff"/>
-<text x="762" y="343" fill="#937cff" font-size="21" font-weight="600" text-anchor="end">2.8%</text>
+<rect x="482" y="326" width="5.4925" height="13" rx="6" fill="#937cff"/>
+<text x="762" y="343" fill="#937cff" font-size="21" font-weight="600" text-anchor="end">3.1%</text>
 
 <text x="176" y="195" fill="#faf6ff" font-size="25" font-weight="600" text-anchor="middle" >C++</text>
-<text x="176" y="244" fill="#c6a2ff" font-size="39" font-weight="700" text-anchor="middle" >55.0%</text>
+<text x="176" y="244" fill="#c6a2ff" font-size="39" font-weight="700" text-anchor="middle" >54.8%</text>
 <text x="176" y="273" fill="#c9c4e3" font-size="17" font-weight="600" text-anchor="middle" >of code bytes</text>
 <rect x="1" y="405" width="798" height="375" rx="26" fill="url(#bg)" stroke="#574170"/>
 <rect x="31" y="435" width="6" height="28" rx="3" fill="url(#neon)" stroke="none"/>
@@ -447,12 +447,12 @@ circle[r="25"],text[y="965"]{transform-origin:center;transform-box:fill-box;anim
 <rect x="754.20" y="660" width="11.3" height="12" rx="2.5" fill="#362b50"/>
 <rect x="754.20" y="675" width="11.3" height="12" rx="2.5" fill="#ffacdf"/>
 <rect x="754.20" y="690" width="11.3" height="12" rx="2.5" fill="#ffacdf"/>
-<rect x="754.20" y="705" width="11.3" height="12" rx="2.5" fill="#5c3a93"/>
+<rect x="754.20" y="705" width="11.3" height="12" rx="2.5" fill="#9752da"/>
 
-<path d="M34.0 593.0 L48.1 593.0 L62.1 593.0 L76.2 593.0 L90.2 593.0 L104.3 593.0 L118.3 593.0 L132.4 593.0 L146.5 593.0 L160.5 593.0 L174.6 593.0 L188.6 593.0 L202.7 593.0 L216.8 592.5 L230.8 593.0 L244.9 593.0 L258.9 593.0 L273.0 592.5 L287.0 592.5 L301.1 577.0 L315.2 580.1 L329.2 566.6 L343.3 592.5 L357.3 589.9 L371.4 587.8 L385.4 593.0 L399.5 593.0 L413.6 593.0 L427.6 593.0 L441.7 593.0 L455.7 593.0 L469.8 593.0 L483.8 593.0 L497.9 593.0 L512.0 593.0 L526.0 519.0 L540.1 592.5 L554.1 592.5 L568.2 592.0 L582.2 589.9 L596.3 585.8 L610.4 591.4 L624.4 589.4 L638.5 593.0 L652.5 590.4 L666.6 592.5 L680.7 586.8 L694.7 590.9 L708.8 582.7 L722.8 593.0 L736.9 592.0 L750.9 578.5 L765.0 564.5V601H34Z" fill="#a668fe" opacity=".15"/>
-<path d="M34.0 593.0 L48.1 593.0 L62.1 593.0 L76.2 593.0 L90.2 593.0 L104.3 593.0 L118.3 593.0 L132.4 593.0 L146.5 593.0 L160.5 593.0 L174.6 593.0 L188.6 593.0 L202.7 593.0 L216.8 592.5 L230.8 593.0 L244.9 593.0 L258.9 593.0 L273.0 592.5 L287.0 592.5 L301.1 577.0 L315.2 580.1 L329.2 566.6 L343.3 592.5 L357.3 589.9 L371.4 587.8 L385.4 593.0 L399.5 593.0 L413.6 593.0 L427.6 593.0 L441.7 593.0 L455.7 593.0 L469.8 593.0 L483.8 593.0 L497.9 593.0 L512.0 593.0 L526.0 519.0 L540.1 592.5 L554.1 592.5 L568.2 592.0 L582.2 589.9 L596.3 585.8 L610.4 591.4 L624.4 589.4 L638.5 593.0 L652.5 590.4 L666.6 592.5 L680.7 586.8 L694.7 590.9 L708.8 582.7 L722.8 593.0 L736.9 592.0 L750.9 578.5 L765.0 564.5" fill="none" stroke="url(#neon)" stroke-width="4" stroke-linejoin="round"/>
-<path id="tracer" d="M34.0 593.0 L48.1 593.0 L62.1 593.0 L76.2 593.0 L90.2 593.0 L104.3 593.0 L118.3 593.0 L132.4 593.0 L146.5 593.0 L160.5 593.0 L174.6 593.0 L188.6 593.0 L202.7 593.0 L216.8 592.5 L230.8 593.0 L244.9 593.0 L258.9 593.0 L273.0 592.5 L287.0 592.5 L301.1 577.0 L315.2 580.1 L329.2 566.6 L343.3 592.5 L357.3 589.9 L371.4 587.8 L385.4 593.0 L399.5 593.0 L413.6 593.0 L427.6 593.0 L441.7 593.0 L455.7 593.0 L469.8 593.0 L483.8 593.0 L497.9 593.0 L512.0 593.0 L526.0 519.0 L540.1 592.5 L554.1 592.5 L568.2 592.0 L582.2 589.9 L596.3 585.8 L610.4 591.4 L624.4 589.4 L638.5 593.0 L652.5 590.4 L666.6 592.5 L680.7 586.8 L694.7 590.9 L708.8 582.7 L722.8 593.0 L736.9 592.0 L750.9 578.5 L765.0 564.5" pathLength="100" fill="none" stroke="#fff" opacity=".9" stroke-dasharray="5 100" stroke-width="4" stroke-linecap="round"/>
-<text x="35" y="501" fill="#6feaff" font-size="22" font-weight="700" text-anchor="start" >431 contributions</text>
+<path d="M34.0 593.0 L48.1 593.0 L62.1 593.0 L76.2 593.0 L90.2 593.0 L104.3 593.0 L118.3 593.0 L132.4 593.0 L146.5 593.0 L160.5 593.0 L174.6 593.0 L188.6 593.0 L202.7 593.0 L216.8 592.5 L230.8 593.0 L244.9 593.0 L258.9 593.0 L273.0 592.5 L287.0 592.5 L301.1 577.0 L315.2 580.1 L329.2 566.6 L343.3 592.5 L357.3 589.9 L371.4 587.8 L385.4 593.0 L399.5 593.0 L413.6 593.0 L427.6 593.0 L441.7 593.0 L455.7 593.0 L469.8 593.0 L483.8 593.0 L497.9 593.0 L512.0 593.0 L526.0 519.0 L540.1 592.5 L554.1 592.5 L568.2 592.0 L582.2 589.9 L596.3 585.8 L610.4 591.4 L624.4 589.4 L638.5 593.0 L652.5 590.4 L666.6 592.5 L680.7 586.8 L694.7 590.9 L708.8 582.7 L722.8 593.0 L736.9 592.0 L750.9 578.5 L765.0 562.5V601H34Z" fill="#a668fe" opacity=".15"/>
+<path d="M34.0 593.0 L48.1 593.0 L62.1 593.0 L76.2 593.0 L90.2 593.0 L104.3 593.0 L118.3 593.0 L132.4 593.0 L146.5 593.0 L160.5 593.0 L174.6 593.0 L188.6 593.0 L202.7 593.0 L216.8 592.5 L230.8 593.0 L244.9 593.0 L258.9 593.0 L273.0 592.5 L287.0 592.5 L301.1 577.0 L315.2 580.1 L329.2 566.6 L343.3 592.5 L357.3 589.9 L371.4 587.8 L385.4 593.0 L399.5 593.0 L413.6 593.0 L427.6 593.0 L441.7 593.0 L455.7 593.0 L469.8 593.0 L483.8 593.0 L497.9 593.0 L512.0 593.0 L526.0 519.0 L540.1 592.5 L554.1 592.5 L568.2 592.0 L582.2 589.9 L596.3 585.8 L610.4 591.4 L624.4 589.4 L638.5 593.0 L652.5 590.4 L666.6 592.5 L680.7 586.8 L694.7 590.9 L708.8 582.7 L722.8 593.0 L736.9 592.0 L750.9 578.5 L765.0 562.5" fill="none" stroke="url(#neon)" stroke-width="4" stroke-linejoin="round"/>
+<path id="tracer" d="M34.0 593.0 L48.1 593.0 L62.1 593.0 L76.2 593.0 L90.2 593.0 L104.3 593.0 L118.3 593.0 L132.4 593.0 L146.5 593.0 L160.5 593.0 L174.6 593.0 L188.6 593.0 L202.7 593.0 L216.8 592.5 L230.8 593.0 L244.9 593.0 L258.9 593.0 L273.0 592.5 L287.0 592.5 L301.1 577.0 L315.2 580.1 L329.2 566.6 L343.3 592.5 L357.3 589.9 L371.4 587.8 L385.4 593.0 L399.5 593.0 L413.6 593.0 L427.6 593.0 L441.7 593.0 L455.7 593.0 L469.8 593.0 L483.8 593.0 L497.9 593.0 L512.0 593.0 L526.0 519.0 L540.1 592.5 L554.1 592.5 L568.2 592.0 L582.2 589.9 L596.3 585.8 L610.4 591.4 L624.4 589.4 L638.5 593.0 L652.5 590.4 L666.6 592.5 L680.7 586.8 L694.7 590.9 L708.8 582.7 L722.8 593.0 L736.9 592.0 L750.9 578.5 L765.0 562.5" pathLength="100" fill="none" stroke="#fff" opacity=".9" stroke-dasharray="5 100" stroke-width="4" stroke-linecap="round"/>
+<text x="35" y="501" fill="#6feaff" font-size="22" font-weight="700" text-anchor="start" >435 contributions</text>
 <text x="765" y="501" fill="#c9c4e3" font-size="22" font-weight="600" text-anchor="end" >54 active days</text>
 <text x="35" y="752" fill="#c9c4e3" font-size="18" font-weight="500" text-anchor="start" >2026-01-02   —   2027-01-02</text>
 <text x="766" y="752" fill="#c9c4e3" font-size="17" font-weight="500" text-anchor="end" >Weekly totals  /  Daily activity</text>
@@ -517,7 +517,7 @@ circle[r="25"],text[y="965"]{transform-origin:center;transform-box:fill-box;anim
 <text x="158" y="948" fill="#ff94cf" font-size="32" font-weight="700" text-anchor="middle" >7 days</text>
 <text x="158" y="986" fill="#c9c4e3" font-size="21" font-weight="600" text-anchor="middle" >Longest streak</text>
 <rect x="526" y="898" width="232" height="117" rx="20" fill="#27203d" stroke="#504567"/>
-<text x="642" y="948" fill="#6feaff" font-size="32" font-weight="700" text-anchor="middle" >55</text>
+<text x="642" y="948" fill="#6feaff" font-size="32" font-weight="700" text-anchor="middle" >59</text>
 <text x="642" y="986" fill="#c9c4e3" font-size="21" font-weight="600" text-anchor="middle" >Last 7 days</text>
 <rect x="1" y="1102" width="798" height="381" rx="26" fill="url(#bg)" stroke="#574170"/>
 <rect x="31" y="1132" width="6" height="28" rx="3" fill="url(#neon)" stroke="none"/>
@@ -535,10 +535,10 @@ circle[r="25"],text[y="965"]{transform-origin:center;transform-box:fill-box;anim
 <circle cx="333" cy="1232" r="31" fill="#6feaff" opacity=".13"/>
 <circle cx="333" cy="1232" r="25" fill="none" stroke="#6feaff" stroke-width="2"/>
 <path d="M1 12H7M17 12H23M7 12a5 5 0 1 0 10 0a5 5 0 1 0-10 0" transform="translate(319 1218) scale(1.16)" fill="none" stroke="#6feaff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="432" y="1244" fill="#6feaff" font-size="33" font-weight="700" text-anchor="middle" >1,774</text>
+<text x="432" y="1244" fill="#6feaff" font-size="33" font-weight="700" text-anchor="middle" >1,778</text>
 <text x="400" y="1282" fill="#faf6ff" font-size="19" font-weight="600" text-anchor="middle" >Indexed commits</text>
 <rect x="320" y="1296" width="160" height="4" rx="2" fill="#443953" stroke="none"/>
-<rect x="320" y="1296" width="141.92000000000002" height="4" rx="2" fill="#6feaff" stroke="none"/>
+<rect x="320" y="1296" width="142.24" height="4" rx="2" fill="#6feaff" stroke="none"/>
 <rect x="529" y="1180" width="232" height="132" rx="18" fill="#27213e" stroke="#493b62"/>
 <circle cx="578" cy="1232" r="31" fill="#ff94cf" opacity=".13"/>
 <circle cx="578" cy="1232" r="25" fill="none" stroke="#ff94cf" stroke-width="2"/>
